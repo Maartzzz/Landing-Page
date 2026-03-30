@@ -1,0 +1,146 @@
+/* Hero estilo pantalla completa con imagen de fondo */
+.cabecera-section {
+  position: relative;
+  width: 200vh;
+  height: 85vh;
+  background: url('../img/fondo.jpg') center center/cover no-repeat;
+  background-color: #42a78d;
+  z-index: 1;
+}
+
+/* Capa oscura */
+.cabecera-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 124, 194, 0.7), rgba(72, 194, 98, 0.6));
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 0;
+}
+
+.cabecera-section .container {
+  z-index: 1;
+  position: relative;
+}
+
+.bg-primary {
+  background-color: rgba(0, 124, 194, 0.55) !important;
+}
+.text-primary {
+  color: rgba(72, 194, 98, 1) !important;
+}
+.bg-light {
+  background-color: rgba(0, 124, 194, 0.45) !important;
+}
+
+/* Horizontal de izquierda a derecha */
+#mision {
+background: linear-gradient(to right, #7CC248, #30A9E1);
+}
+
+/* Horizontal de derecha a izquierda */
+#vision {
+background: linear-gradient(to left, #7CC248, #30A9E1);
+}
+
+#carouselQuienes img {
+  max-height: 450px;
+  object-fit: cover;
+}
+
+a i {
+  transition: transform 0.3s;
+}
+
+a:hover i {
+  transform: scale(1.2);
+}
+
+i.fas, i.far {
+  font-size: 2.2rem; /* Escala mejor en móviles */
+  color: rgba(72, 194, 98, 1);
+}
+
+.shadow {
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+/* Navbar siempre visible, pero cambia al hacer scroll */
+.navbar {
+  background-color: rgba(0, 0, 0, 0);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Al hacer scroll: más transparente y con sombra */
+.navbar.scrolled {
+  background-color: rgba(58, 72, 119, 0.753)
+}
+
+.navbar-toggler {
+  font-size: 1rem;
+  color: white;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.radley-regular {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.radley-regular-italic {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+p.card-text {
+  color: #046b04;
+  font-family: "Radley", serif;
+}
+
+.card-title {
+  color: #004b06;
+  font-family: "Radley", serif;
+}
+
+.card {
+  background-color: #a6e6bb5e;
+  border: 1px solid #0f6e27;
+}
+
+/* Sección de suscripción general */
+/* Sección completa con imagen y gradiente */
+.suscripcion-section {
+  background: linear-gradient(to bottom, rgba(48, 169, 225, 0.6), rgba(124, 194, 72, 0.6)),
+              url('../img/suscribete.jpg') center center / cover no-repeat;
+  background-blend-mode: overlay;
+  min-height: 80vh;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Asegura que el texto y formularios estén por encima del fondo */
+.suscripcion-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Formulario */
+.suscripcion-section form {
+  z-index: 2;
+}
+
+/* Responsive ajuste */
+@media (max-width: 768px) {
+  .suscripcion-section {
+    background-position: center;
+  }
+}
+
+
+
